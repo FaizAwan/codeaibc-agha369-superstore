@@ -1,2 +1,5 @@
-# codeaibc-agha369-superstore
-superstore by Muhammad Masna
+# superstore
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/superstore/
